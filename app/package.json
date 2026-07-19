@@ -1,0 +1,14 @@
+{
+  "name": "eks-ha-app",
+  "version": "1.0.0",
+  "description": "High Availability Demo for Amazon EKS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "DevOps Project",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
